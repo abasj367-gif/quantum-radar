@@ -1,0 +1,9 @@
+{
+  "name": "quantum-radar",
+  "version": "1.0.0",
+  "description": "Quantum Radar 3D Visualization",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 3000"
+  }
+}
